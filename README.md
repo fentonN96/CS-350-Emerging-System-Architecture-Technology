@@ -2,7 +2,7 @@
 
 # Summary and what problem it was solving. 
   - Building a functional embedded thermostat using a Raspberry Pi.
-  - I gained experience using the same concepts from class and now able to apply them in real embedded devices (sensors, IoT controllers, etc.); I understand how the combination of hardware and software works together. The main issue it solved was creating a real-time controller that could read sensor input and react; using GPIO, timers, and a state machine. 
+  - I gained experience using the same concepts from class and am now able to apply them in real embedded devices (sensors, IoT controllers, etc.). I will say that this course has given me a better understanding of how hardware and software work together (past classes only had visual but not physical hardware). The main issue it solved was creating a real-time controller that could read sensor input and react; using GPIO, timers, and a state machine. 
 
 # What particularly went well?
   - Throughout the whole project, I was able to follow the guideline modules and had to do multiple troubleshooting sessions, which I did well at overcoming the breadboard, location of GPIO pins, and not getting overwhelmed by the amount of wires. In addition, my code was organized so that the time loops and time machine functioned properly.
